@@ -23,7 +23,7 @@ with this recipe for tilib setup:
     wget http://www.ti.com/lit/sw/slac460j/slac460j.zip
 
     wget https://github.com/downloads/signal11/hidapi/hidapi-0.7.0.zip
-    unzip slac460.zip  
+    unzip slac460j.zip  
     unzip hidapi-0.7.0.zip 
     cd MSPDebugStack_OS_Package/ThirdParty/
     mkdir lib
