@@ -43,4 +43,14 @@ Step3: Continue to input to install toolchain
 
 ### openocd ###
 
+### Eclipse ###
+
+Eclipse needs java:
+
+    > sudo add-apt-repository ppa:webupd8team/java
+    > sudo apt-get update
+    > sudo apt-get install oracle-java8-installer
+
+Download and extract [Eclipse IDE for C/C++ Developers](https://eclipse.org/downloads/)
+
 
