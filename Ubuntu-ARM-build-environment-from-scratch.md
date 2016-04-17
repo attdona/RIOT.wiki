@@ -65,6 +65,7 @@ configure.ac:
     m4_ifdef([AM_PROG_AR], [AM_PROG_AR])
     ...
 
+Build protoc:
 
     > ./configure
     > make
