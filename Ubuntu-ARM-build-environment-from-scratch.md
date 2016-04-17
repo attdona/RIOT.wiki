@@ -50,6 +50,23 @@ Install cmock:
 
     > git clone --recursive https://github.com/throwtheswitch/cmock.git
 
+Download protobuf 2.6 from [here](https://developers.google.com/protocol-buffers/docs/downloads#release-packages), extract and follow the README instructions:
+
+    > ./autogen.sh
+
+If autogen give warnings like: linking libtool libraries using a non-POSIX
+then in file configure.ac, after ACX_USE_SYSTEM_EXTENSIONS, add the following line:
+
+    ACX_USE_SYSTEM_EXTENSIONS
+
+    m4_ifdef([AM_PROG_AR], [AM_PROG_AR])
+
+    > ./configure
+    > make
+    > make check
+    > sudo make install
+    > sudo ldconfig
+
 ### ruby ###
 
 This steps are extracted from https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-with-rbenv-on-ubuntu-14-04:
