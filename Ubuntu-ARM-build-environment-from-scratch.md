@@ -24,9 +24,24 @@ a suggested but not mandatory option is to install the synaptic package manager
 
     > sudo apt-get install synaptic
 
+### Tools ###
+
 Install git:
 
     > sudo apt-get install git
+
+Set python 3 as default interpreter:
+
+    > alias python=python3 (optional, just for running python scripts from shell)
+    > sudo apt-get install python3-pip
+    > sudo pip3 install pyaml
+
+pyaml is needed for reading mocks.yml files for removing mocked modules at link phase.
+
+
+Install minicom:
+
+    > sudo apt-get install minicom
 
 ### gcc cross compiler ###
 
@@ -42,6 +57,23 @@ Step3: Continue to input to install toolchain
        "sudo apt-get install gcc-arm-embedded"
 
 ### openocd ###
+
+    > sudo apt-get install libtool autoconf
+    > git clone https://github.com/daniel-k/openocd.git
+    > cd openocd
+    > git checkout riot_patched
+    > ./bootstrap
+    > ./configure
+    > sudo make install
+
+### Energia ###
+
+Download latest [energia](http://energia.nu/download/) binary and extract in /opt and follow
+[Setup Energia on Linux](http://energia.nu/guide/guide_linux/) instructions:
+
+    # download 71-ti-permissions.rules
+    > mv 71-ti-permissions.rules /etc/udev/rules.d/
+    > sudo service udev restart
 
 ### Eclipse ###
 
