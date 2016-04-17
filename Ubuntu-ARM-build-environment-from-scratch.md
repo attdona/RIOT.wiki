@@ -58,13 +58,18 @@ Step3: Continue to input to install toolchain
 
 ### openocd ###
 
-    > sudo apt-get install libtool autoconf
+    > sudo apt-get install libtool autoconf texinfo libusb-dev libusb-1.0.0-dev
     > git clone https://github.com/daniel-k/openocd.git
     > cd openocd
     > git checkout riot_patched
     > ./bootstrap
     > ./configure
     > sudo make install
+
+#### Test openocd ####
+
+Add dialout group to your user:
+    > sudo usermod -a -G dialout <user_id>
 
 ### Energia ###
 
