@@ -1,4 +1,4 @@
-## ARM developmen setup for Ubuntu (14.04) ## 
+## ARM dev setup for Ubuntu (14.04) ##
 
 After a fresh installation of Ubuntu upgrade the system:
 
@@ -63,6 +63,12 @@ Clone protobuf from [github](https://github.com/google/protobuf.git), extract an
     > python3 setup.py test
     > sudo python3 setup.py install
 
+For the embedded side clone [protoc-c](https://github.com/protobuf-c/protobuf-c.git), build and install:
+
+    > ./autogen.sh
+    > ./configure
+    > make
+    > sudo make install
 
 ### ruby ###
 
