@@ -35,6 +35,7 @@ Set python 3 as default interpreter:
     > alias python=python3 (optional, just for running python scripts from shell)
     > sudo apt-get install python3-pip
     > sudo pip3 install pyaml
+    > sudo pip3 install pyserial
 
 pyaml is needed for reading mocks.yml files for removing mocked modules at link phase.
 
@@ -42,6 +43,36 @@ pyaml is needed for reading mocks.yml files for removing mocked modules at link 
 Install minicom:
 
     > sudo apt-get install minicom
+
+#### TDD tools ####
+
+Install cmock:
+
+    > git clone --recursive https://github.com/throwtheswitch/cmock.git
+
+### ruby ###
+
+This steps are extracted from https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-with-rbenv-on-ubuntu-14-04:
+
+Install prerequisites
+
+    > sudo apt-get install git-core curl zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev python-software-properties libffi-dev
+
+
+    > cd
+    > git clone git://github.com/sstephenson/rbenv.git .rbenv
+    > echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc
+    > echo 'eval "$(rbenv init -)"' >> ~/.bashrc
+
+    > git clone git://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
+    > echo 'export PATH="$HOME/.rbenv/plugins/ruby-build/bin:$PATH"' >> ~/.bashrc
+    > source ~/.bashrc
+
+As the user that will be using Ruby, install it with these commands:
+
+    > rbenv install -v 2.3.0
+    > rbenv global 2.3.0
+
 
 ### gcc cross compiler ###
 
