@@ -57,9 +57,14 @@ Download protobuf 2.6 from [here](https://developers.google.com/protocol-buffers
 If autogen give warnings like: linking libtool libraries using a non-POSIX
 then in file configure.ac, after ACX_USE_SYSTEM_EXTENSIONS, add the following line:
 
+configure.ac:
+
+    ...
     ACX_USE_SYSTEM_EXTENSIONS
 
     m4_ifdef([AM_PROG_AR], [AM_PROG_AR])
+    ...
+
 
     > ./configure
     > make
