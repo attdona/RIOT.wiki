@@ -69,6 +69,7 @@ Step3: Continue to input to install toolchain
 #### Test openocd ####
 
 Add dialout group to your user:
+
     > sudo usermod -a -G dialout <user_id>
 
 ### Energia ###
