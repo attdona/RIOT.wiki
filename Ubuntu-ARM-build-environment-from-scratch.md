@@ -50,28 +50,19 @@ Install cmock:
 
     > git clone --recursive https://github.com/throwtheswitch/cmock.git
 
-Download protobuf 2.6 from [here](https://developers.google.com/protocol-buffers/docs/downloads#release-packages), extract and follow the README instructions:
+Clone protobuf from [github](https://github.com/google/protobuf.git), extract and follow the README instructions:
 
     > ./autogen.sh
-
-If autogen give warnings like: linking libtool libraries using a non-POSIX
-then in file configure.ac, after ACX_USE_SYSTEM_EXTENSIONS, add the following line:
-
-configure.ac:
-
-    ...
-    ACX_USE_SYSTEM_EXTENSIONS
-
-    m4_ifdef([AM_PROG_AR], [AM_PROG_AR])
-    ...
-
-Build protoc:
-
     > ./configure
     > make
     > make check
     > sudo make install
     > sudo ldconfig
+    > cd python
+    > python3 setup.py build
+    > python3 setup.py test
+    > sudo python3 setup.py install
+
 
 ### ruby ###
 
