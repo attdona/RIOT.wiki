@@ -66,12 +66,7 @@ Step3: Continue to input to install toolchain
     > ./configure
     > sudo make install
 
-#### Test openocd ####
-
-Add dialout group to your user:
-
-    > sudo usermod -a -G dialout <user_id>
-
+   
 ### Energia ###
 
 Download latest [energia](http://energia.nu/download/) binary and extract in /opt and follow
@@ -80,6 +75,9 @@ Download latest [energia](http://energia.nu/download/) binary and extract in /op
     # download 71-ti-permissions.rules
     > mv 71-ti-permissions.rules /etc/udev/rules.d/
     > sudo service udev restart
+    > sudo usermod -a -G dialout <user_id>
+
+After adding dialout group logout and login again.
 
 ### Eclipse ###
 
